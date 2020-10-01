@@ -1,3 +1,5 @@
+
+**Import a Package**
 Whenever a Go program encounters an import statement, it looks for the package in the Go’s standard library ($GOROOT/src). If the package is not available there, then Go refers to the system's environment variable GOPATH which is the path to Go workspace directory and looks for packages in $GOPATH/src directory.
 
 A Go workspace directory must have three sub-directories  src, pkg and bin
@@ -10,4 +12,8 @@ The pkg directory contains default packages like fmt. Any go program without pac
 
 **bin**
 The bin directory contains binary executable files. These files are created by go install commands. go install command runs go build command internally and then outputs these files to the bin directory.
+
+**Package naming convention**
+Go community recommends to use plain and simple names for packages. A package names with under_scores, hy-phens or mixedCaps should be avoided.
+
 
