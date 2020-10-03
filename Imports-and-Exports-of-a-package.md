@@ -18,4 +18,9 @@ The bin directory contains binary executable files. These files are created by g
 
 Go community recommends to use plain and simple names for packages. A package names with under_scores, hy-phens or mixedCaps should be avoided.
 
+**Export a package**
 
+Like export syntax in JavaScript, Go exports a variable if a variable name starts with Uppercase. All other variables not starting with an uppercase letter is private to the package.
+
+**Key point:**
+Export members can be of any type like constant, map, function, struct, array, slice etc but they only need to be capitalized if they are exported from another package. If we want to access a variable in x.go file from y.go which belongs to same package that variable need not to be capitalized.
