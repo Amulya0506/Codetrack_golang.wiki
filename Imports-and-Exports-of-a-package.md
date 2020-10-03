@@ -28,3 +28,8 @@ Export members can be of any type like constant, map, function, struct, array, s
 **Nested package**
 
 Go supports nested packages. Lets assume we have hello package inside a greet package. If we want to access something from hello package import statement must be like "greet/hello" 
+
+**Package compilation**
+
+go run -compiles a go program
+go install -compiles a package and create an archive file
