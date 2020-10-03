@@ -24,3 +24,7 @@ Like export syntax in JavaScript, Go exports a variable if a variable name start
 
 **Key point:**
 Export members can be of any type like constant, map, function, struct, array, slice etc but they only need to be capitalized if they are exported from another package. If we want to access a variable in x.go file from y.go which belongs to same package that variable need not to be capitalized.
+
+**Nested package**
+
+Go supports nested packages. Lets assume we have hello package inside a greet package. If we want to access something from hello package import statement must be like "greet/hello" 
