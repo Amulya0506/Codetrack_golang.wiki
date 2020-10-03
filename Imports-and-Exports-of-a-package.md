@@ -32,4 +32,5 @@ Go supports nested packages. Lets assume we have hello package inside a greet pa
 **Package compilation**
 
 go run -compiles a go program
-go install -compiles a package and create an archive file
+
+go install -compiles a package and create an archive file. The package archive file is created to avoid compilation of the package every single time it is imported in a program
